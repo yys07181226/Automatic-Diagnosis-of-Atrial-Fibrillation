@@ -1,0 +1,15 @@
+predictor,,DNN,DNN
+predicted label,,not present,present
+diagnosis,true label,,
+Cluster0,not present,333,50
+Cluster0,present,56,701
+Cluster1,not present,650,25
+Cluster1,present,10,455
+Cluster2,not present,1031,24
+Cluster2,present,41,44
+Cluster3,not present,953,67
+Cluster3,present,45,75
+Cluster4,not present,897,136
+Cluster4,present,24,83
+Cluster5,not present,1056,28
+Cluster5,present,28,28
